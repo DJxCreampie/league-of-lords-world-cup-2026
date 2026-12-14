@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:34:12.370Z",
+  "generatedAt": "2026-12-14T21:33:23.843Z",
   "source": "football-data.org",
   "meta": {
     "competitionCode": "WC",
@@ -2295,7 +2295,7 @@
       "winnerTeamId": "team-argentina",
       "sourceProvider": "football-data.org",
       "sourceStatus": "FINISHED",
-      "lastUpdated": "2026-08-02T20:20:11Z"
+      "lastUpdated": "2026-12-14T10:37:36Z"
     },
     {
       "matchId": "537387",
